@@ -4,6 +4,24 @@ Welcome to your new [Mastra](https://mastra.ai/) project! We're excited to see w
 
 ## Getting Started
 
+### Use LM Studio local model (openai/gpt-oss-20b)
+
+This project is configured to use the OpenAI-compatible LM Studio endpoint.
+
+1. In LM Studio, load `openai/gpt-oss-20b` and start the local server.
+2. Set environment variables (copy from `.env.example`):
+
+```shell
+OPENAI_API_KEY=lm-studio
+OPENAI_BASE_URL=http://127.0.0.1:1234/v1
+```
+
+3. Start Mastra:
+
+```shell
+npm run dev
+```
+
 Start the development server:
 
 ```shell
